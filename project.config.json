@@ -1,0 +1,26 @@
+{
+  "description": "微信小游戏项目配置",
+  "packOptions": {
+    "ignore": [],
+    "include": []
+  },
+  "setting": {
+    "urlCheck": true,
+    "es6": true,
+    "postcss": true,
+    "minified": true,
+    "enhance": true,
+    "lazyload": true,
+    "bundle": false,
+    "uglifyFileName": false,
+    "uploadWithSourceMap": true
+  },
+  "appid": "your-app-id-here",
+  "projectname": "wechat-mini-game",
+  "libVersion": "3.3.0",
+  "condition": {},
+  "editorSetting": {
+    "tabIndent": "insertSpaces",
+    "tabSize": 2
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "category": "pinyin",
+      "question": "\"妈\" 的拼音是？",
+      "choices": [
+        "mā",
+        "má",
+        "mǎ",
+        "mà"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 2,
+      "category": "pinyin",
+      "question": "\"大\" 的拼音是？",
+      "choices": [
+        "dā",
+        "dá",
+        "dǎ",
+        "dà"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 3,
+      "category": "pinyin",
+      "question": "\"花\" 的拼音是？",
+      "choices": [
+        "huā",
+        "huá",
+        "huǎ",
+        "huà"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 4,
+      "category": "pinyin",
+      "question": "\"鸟\" 的拼音是？",
+      "choices": [
+        "niāo",
+        "niáo",
+        "niǎo",
+        "niào"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 5,
+      "category": "pinyin",
+      "question": "\"山\" 的拼音是？",
+      "choices": [
+        "sān",
+        "sán",
+        "sǎn",
+        "shān"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 6,
+      "category": "pinyin",
+      "question": "\"水\" 的拼音是？",
+      "choices": [
+        "suǐ",
+        "shuǐ",
+        "shǔi",
+        "shùi"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 7,
+      "category": "pinyin",
+      "question": "\"天\" 的拼音是？",
+      "choices": [
+        "tiān",
+        "tián",
+        "tiǎn",
+        "tiàn"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 8,
+      "category": "pinyin",
+      "question": "\"中\" 的拼音是？",
+      "choices": [
+        "zhōng",
+        "zhóng",
+        "zhǒng",
+        "zhòng"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 9,
+      "category": "pinyin",
+      "question": "\"人\" 的拼音是？",
+      "choices": [
+        "rén",
+        "rěn",
+        "rèn",
+        "rēng"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 10,
+      "category": "pinyin",
+      "question": "\"月\" 的拼音是？",
+      "choices": [
+        "yuē",
+        "yüè",
+        "yuè",
+        "yùe"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 11,
+      "category": "pinyin",
+      "question": "\"风\" 的拼音是？",
+      "choices": [
+        "fēn",
+        "féng",
+        "fěng",
+        "fēng"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 12,
+      "category": "pinyin",
+      "question": "\"云\" 的拼音是？",
+      "choices": [
+        "yún",
+        "yǔn",
+        "yùn",
+        "yūn"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 13,
+      "category": "pinyin",
+      "question": "\"火\" 的拼音是？",
+      "choices": [
+        "hǔo",
+        "huǒ",
+        "hùo",
+        "huō"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 14,
+      "category": "pinyin",
+      "question": "\"目\" 的拼音是？",
+      "choices": [
+        "mù",
+        "mú",
+        "mǔ",
+        "mū"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 15,
+      "category": "pinyin",
+      "question": "\"口\" 的拼音是？",
+      "choices": [
+        "kōu",
+        "kóu",
+        "kǒu",
+        "kòu"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 16,
+      "category": "pinyin",
+      "question": "\"手\" 的拼音是？",
+      "choices": [
+        "sǒu",
+        "shòu",
+        "shǒu",
+        "shōu"
+      ],
+      "answer": 2
+    }
+  ]
+}
