@@ -1,0 +1,172 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "category": "character",
+      "question": "哪个字是 \"太阳\" 的意思？",
+      "choices": [
+        "月",
+        "星",
+        "日",
+        "云"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 2,
+      "category": "character",
+      "question": "\"上\" 的反义词是？",
+      "choices": [
+        "大",
+        "下",
+        "小",
+        "中"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 3,
+      "category": "character",
+      "question": "\"左\" 的反义词是？",
+      "choices": [
+        "右",
+        "前",
+        "后",
+        "中"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 4,
+      "category": "character",
+      "question": "\"多\" 的反义词是？",
+      "choices": [
+        "大",
+        "小",
+        "少",
+        "高"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 5,
+      "category": "character",
+      "question": "三个 \"口\" 是什么字？",
+      "choices": [
+        "田",
+        "品",
+        "昌",
+        "晶"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 6,
+      "category": "character",
+      "question": "哪个字表示 \"树木\"？",
+      "choices": [
+        "林",
+        "森",
+        "木",
+        "本"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 7,
+      "category": "character",
+      "question": "\"明\" 字由哪两个字组成？",
+      "choices": [
+        "日+月",
+        "日+星",
+        "月+亮",
+        "日+天"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 8,
+      "category": "character",
+      "question": "\"休\" 字的意思是？",
+      "choices": [
+        "休息",
+        "身体",
+        "修理",
+        "体育"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 9,
+      "category": "character",
+      "question": "哪个字是 \"说话\" 的意思？",
+      "choices": [
+        "讲",
+        "听",
+        "看",
+        "写"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 10,
+      "category": "character",
+      "question": "\"大\" 加一点是什么字？",
+      "choices": [
+        "太",
+        "天",
+        "夫",
+        "犬"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 11,
+      "category": "character",
+      "question": "\"小\" 加一横是什么字？",
+      "choices": [
+        "少",
+        "不",
+        "下",
+        "木"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 12,
+      "category": "character",
+      "question": "哪个字是 \"漂亮的花朵\"？",
+      "choices": [
+        "花",
+        "草",
+        "树",
+        "叶"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 13,
+      "category": "character",
+      "question": "哪个字表示 \"站立\"？",
+      "choices": [
+        "坐",
+        "立",
+        "走",
+        "跑"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 14,
+      "category": "character",
+      "question": "\"门\" 里加 \"口\" 是什么字？",
+      "choices": [
+        "间",
+        "问",
+        "闻",
+        "闪"
+      ],
+      "answer": 1
+    }
+  ]
+}
